@@ -1,4 +1,4 @@
-name: Deploy ARM Template1
+name: Deploy ARM Template12
 
 on:
   push:
