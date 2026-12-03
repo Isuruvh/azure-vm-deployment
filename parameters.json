@@ -12,13 +12,13 @@
             "value": "vnet-australiaeast-1"
         },
         "publicIpAddressId": {
-            "value": "DC1-ip"
+            "value": "DC2-ip"
         },
         "pipDeleteOption": {
             "value": "Detach"
         },
         "publicIpAddressName": {
-            "value": "DC1-ip"
+            "value": "DC2-ip"
         },
         "publicIpAddressType": {
             "value": "Static"
@@ -27,25 +27,25 @@
             "value": "Standard"
         },
         "networkInterfaceName": {
-            "value": "DC1533"
+            "value": "DC2533"
         },
         "enableAcceleratedNetworking": {
             "value": true
         },
         "networkSecurityGroupName": {
-            "value": "DC1-nsg"
+            "value": "DC2-nsg"
         },
         "networkSecurityGroupRules": {
             "value": []
         },
         "virtualMachineName": {
-            "value": "DC1"
+            "value": "DC2"
         },
         "virtualMachineComputerName": {
-            "value": "DC1"
+            "value": "DC2"
         },
         "virtualMachineRG": {
-            "value": "RG5"
+            "value": "RG1"
         },
         "virtualMachineSize": {
             "value": "Standard_D2ads_v6"
@@ -131,7 +131,7 @@
             "value": []
         },
         "vnetResourceGroupName": {
-            "value": "RG5"
+            "value": "RG1"
         },
         "vnetDeploymentName": {
             "value": "vnetaustraliaeastTemplateDeployment1793870546656"
