@@ -242,9 +242,9 @@
                         "deleteOption": "[parameters('osDiskDeleteOption')]"
                     },
                     "imageReference": {
-                        "publisher": "Ubantu",
-                        "offer": "",
-                        "sku": "Ubuntu Server 20.04 LTS – x64 Gen2",
+                        "publisher": "MicrosoftWindowsServer",
+                        "offer": "WindowsServer",
+                        "sku": "2025-datacenter-azure-edition",
                         "version": "latest"
                     },
                     "diskControllerType": "[parameters('diskControllerType')]"
