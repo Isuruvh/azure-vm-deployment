@@ -45,7 +45,7 @@
             "value": "DC2"
         },
         "virtualMachineRG": {
-            "value": "RG1"
+            "value": "RG5"
         },
         "virtualMachineSize": {
             "value": "Standard_D2ads_v6"
@@ -131,7 +131,7 @@
             "value": []
         },
         "vnetResourceGroupName": {
-            "value": "RG1"
+            "value": "RG5"
         },
         "vnetDeploymentName": {
             "value": "vnetaustraliaeastTemplateDeployment1793870546656"
